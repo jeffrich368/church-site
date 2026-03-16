@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { FadeIn } from '../components/FadeIn';
 import { Heart, CreditCard, Smartphone, ShieldCheck, ChevronRight } from 'lucide-react';
 
